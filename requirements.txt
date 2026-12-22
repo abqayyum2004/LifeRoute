@@ -1,0 +1,2 @@
+# Only needed for the optional PC-to-ESP32 serial relay. The direct simulator uses Python stdlib.
+pyserial>=3.5

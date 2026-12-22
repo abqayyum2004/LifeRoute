@@ -1,0 +1,26 @@
+# Secrets and private data
+secrets.h
+.env
+resident_rooms.json
+
+# Runtime database
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Arduino build output
+build/
+*.bin
+*.elf
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

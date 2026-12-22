@@ -1,0 +1,5162 @@
+[
+  {
+    "node": 1,
+    "loop": 1,
+    "kind": "D",
+    "num": 1,
+    "addr": "N01L01D001",
+    "zone": 1,
+    "dev": "HEAT",
+    "graph_node": "L0:parkW"
+  },
+  {
+    "node": 1,
+    "loop": 1,
+    "kind": "D",
+    "num": 2,
+    "addr": "N01L01D002",
+    "zone": 1,
+    "dev": "HEAT",
+    "graph_node": "L0:parkW"
+  },
+  {
+    "node": 1,
+    "loop": 1,
+    "kind": "D",
+    "num": 3,
+    "addr": "N01L01D003",
+    "zone": 1,
+    "dev": "HEAT",
+    "graph_node": "L0:parkW"
+  },
+  {
+    "node": 1,
+    "loop": 1,
+    "kind": "D",
+    "num": 4,
+    "addr": "N01L01D004",
+    "zone": 1,
+    "dev": "HEAT",
+    "graph_node": "L0:parkW"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "D",
+    "num": 1,
+    "addr": "N01L02D001",
+    "zone": 6,
+    "dev": "HEAT",
+    "graph_node": "L0:parkE"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "D",
+    "num": 2,
+    "addr": "N01L02D002",
+    "zone": 6,
+    "dev": "HEAT",
+    "graph_node": "L0:parkE"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "D",
+    "num": 3,
+    "addr": "N01L02D003",
+    "zone": 6,
+    "dev": "HEAT",
+    "graph_node": "L0:parkE"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "D",
+    "num": 4,
+    "addr": "N01L02D004",
+    "zone": 6,
+    "dev": "HEAT",
+    "graph_node": "L0:parkE"
+  },
+  {
+    "node": 1,
+    "loop": 1,
+    "kind": "D",
+    "num": 5,
+    "addr": "N01L01D005",
+    "zone": 1,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L0:guard"
+  },
+  {
+    "node": 1,
+    "loop": 1,
+    "kind": "D",
+    "num": 6,
+    "addr": "N01L01D006",
+    "zone": 2,
+    "dev": "HEAT",
+    "graph_node": "L0:guard"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "D",
+    "num": 5,
+    "addr": "N01L02D005",
+    "zone": 6,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L0:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "D",
+    "num": 6,
+    "addr": "N01L02D006",
+    "zone": 7,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L0:stair"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "D",
+    "num": 7,
+    "addr": "N01L02D007",
+    "zone": 7,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L0:stair"
+  },
+  {
+    "node": 1,
+    "loop": 1,
+    "kind": "D",
+    "num": 7,
+    "addr": "N01L01D007",
+    "zone": 2,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L0:liftA"
+  },
+  {
+    "node": 1,
+    "loop": 1,
+    "kind": "D",
+    "num": 8,
+    "addr": "N01L01D008",
+    "zone": 2,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L0:liftB"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "D",
+    "num": 8,
+    "addr": "N01L02D008",
+    "zone": 7,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L0:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "D",
+    "num": 9,
+    "addr": "N01L02D009",
+    "zone": 7,
+    "dev": "HEAT",
+    "graph_node": "L0:elec"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "D",
+    "num": 10,
+    "addr": "N01L02D010",
+    "zone": 7,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L0:care"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "M",
+    "num": 1,
+    "addr": "N01L02M001",
+    "zone": 6,
+    "dev": "PULL-STATION",
+    "graph_node": "L0:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "M",
+    "num": 2,
+    "addr": "N01L02M002",
+    "zone": 6,
+    "dev": "PULL-STATION",
+    "graph_node": "L0:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 1,
+    "kind": "M",
+    "num": 1,
+    "addr": "N01L01M001",
+    "zone": 1,
+    "dev": "PULL-STATION",
+    "graph_node": "L0:guard"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "M",
+    "num": 3,
+    "addr": "N01L02M003",
+    "zone": 6,
+    "dev": "MONITOR",
+    "graph_node": "L0:stair"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "M",
+    "num": 4,
+    "addr": "N01L02M004",
+    "zone": 6,
+    "dev": "VALVE-TAMPER",
+    "graph_node": "L0:stair"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "M",
+    "num": 5,
+    "addr": "N01L02M005",
+    "zone": 6,
+    "dev": "RELAY",
+    "graph_node": "L0:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 2,
+    "kind": "M",
+    "num": 6,
+    "addr": "N01L02M006",
+    "zone": 7,
+    "dev": "RELAY",
+    "graph_node": "L0:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 1,
+    "addr": "N01L03D001",
+    "zone": 11,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:A_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 2,
+    "addr": "N01L03D002",
+    "zone": 11,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:A_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 3,
+    "addr": "N01L03D003",
+    "zone": 11,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:A_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 4,
+    "addr": "N01L03D004",
+    "zone": 11,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:A_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 5,
+    "addr": "N01L03D005",
+    "zone": 11,
+    "dev": "HEAT",
+    "graph_node": "L1:A_utility"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 6,
+    "addr": "N01L03D006",
+    "zone": 12,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:A_dining"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 7,
+    "addr": "N01L03D007",
+    "zone": 12,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:A_dining"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 8,
+    "addr": "N01L03D008",
+    "zone": 12,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:A_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 9,
+    "addr": "N01L03D009",
+    "zone": 12,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:A_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 10,
+    "addr": "N01L03D010",
+    "zone": 12,
+    "dev": "HEAT",
+    "graph_node": "L1:A_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 11,
+    "addr": "N01L03D011",
+    "zone": 13,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:A_formal"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 12,
+    "addr": "N01L03D012",
+    "zone": 13,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:A_formal"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 1,
+    "addr": "N01L04D001",
+    "zone": 16,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:B_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 2,
+    "addr": "N01L04D002",
+    "zone": 16,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:B_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 3,
+    "addr": "N01L04D003",
+    "zone": 16,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:B_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 4,
+    "addr": "N01L04D004",
+    "zone": 16,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:B_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 5,
+    "addr": "N01L04D005",
+    "zone": 16,
+    "dev": "HEAT",
+    "graph_node": "L1:B_utility"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 6,
+    "addr": "N01L04D006",
+    "zone": 17,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:B_dining"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 7,
+    "addr": "N01L04D007",
+    "zone": 17,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:B_dining"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 8,
+    "addr": "N01L04D008",
+    "zone": 17,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:B_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 9,
+    "addr": "N01L04D009",
+    "zone": 17,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:B_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 10,
+    "addr": "N01L04D010",
+    "zone": 17,
+    "dev": "HEAT",
+    "graph_node": "L1:B_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 11,
+    "addr": "N01L04D011",
+    "zone": 18,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:B_formal"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 12,
+    "addr": "N01L04D012",
+    "zone": 18,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:B_formal"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 13,
+    "addr": "N01L03D013",
+    "zone": 13,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:C_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 14,
+    "addr": "N01L03D014",
+    "zone": 13,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:C_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 15,
+    "addr": "N01L03D015",
+    "zone": 13,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:C_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 16,
+    "addr": "N01L03D016",
+    "zone": 14,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:C_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 17,
+    "addr": "N01L03D017",
+    "zone": 14,
+    "dev": "HEAT",
+    "graph_node": "L1:C_utility"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 18,
+    "addr": "N01L03D018",
+    "zone": 14,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:C_dining"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 19,
+    "addr": "N01L03D019",
+    "zone": 14,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:C_dining"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 20,
+    "addr": "N01L03D020",
+    "zone": 14,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:C_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 21,
+    "addr": "N01L03D021",
+    "zone": 15,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:C_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 22,
+    "addr": "N01L03D022",
+    "zone": 15,
+    "dev": "HEAT",
+    "graph_node": "L1:C_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 23,
+    "addr": "N01L03D023",
+    "zone": 15,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:C_formal"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 24,
+    "addr": "N01L03D024",
+    "zone": 15,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:C_formal"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 13,
+    "addr": "N01L04D013",
+    "zone": 18,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:D_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 14,
+    "addr": "N01L04D014",
+    "zone": 18,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:D_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 15,
+    "addr": "N01L04D015",
+    "zone": 18,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:D_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 16,
+    "addr": "N01L04D016",
+    "zone": 19,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:D_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 17,
+    "addr": "N01L04D017",
+    "zone": 19,
+    "dev": "HEAT",
+    "graph_node": "L1:D_utility"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 18,
+    "addr": "N01L04D018",
+    "zone": 19,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:D_dining"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 19,
+    "addr": "N01L04D019",
+    "zone": 19,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:D_dining"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 20,
+    "addr": "N01L04D020",
+    "zone": 19,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:D_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 21,
+    "addr": "N01L04D021",
+    "zone": 20,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:D_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 22,
+    "addr": "N01L04D022",
+    "zone": 20,
+    "dev": "HEAT",
+    "graph_node": "L1:D_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 23,
+    "addr": "N01L04D023",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:D_formal"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 24,
+    "addr": "N01L04D024",
+    "zone": 20,
+    "dev": "MULTI-CO",
+    "graph_node": "L1:D_formal"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "D",
+    "num": 25,
+    "addr": "N01L04D025",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 9,
+    "kind": "D",
+    "num": 1,
+    "addr": "N01L09D001",
+    "zone": 41,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 9,
+    "kind": "D",
+    "num": 2,
+    "addr": "N01L09D002",
+    "zone": 41,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:stair"
+  },
+  {
+    "node": 1,
+    "loop": 9,
+    "kind": "D",
+    "num": 3,
+    "addr": "N01L09D003",
+    "zone": 41,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:stair"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "D",
+    "num": 25,
+    "addr": "N01L03D025",
+    "zone": 15,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:liftA"
+  },
+  {
+    "node": 1,
+    "loop": 9,
+    "kind": "D",
+    "num": 4,
+    "addr": "N01L09D004",
+    "zone": 41,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:liftB"
+  },
+  {
+    "node": 1,
+    "loop": 9,
+    "kind": "D",
+    "num": 5,
+    "addr": "N01L09D005",
+    "zone": 41,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 9,
+    "kind": "D",
+    "num": 6,
+    "addr": "N01L09D006",
+    "zone": 42,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L1:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "M",
+    "num": 1,
+    "addr": "N01L04M001",
+    "zone": 16,
+    "dev": "PULL-STATION",
+    "graph_node": "L1:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "M",
+    "num": 2,
+    "addr": "N01L04M002",
+    "zone": 16,
+    "dev": "PULL-STATION",
+    "graph_node": "L1:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "M",
+    "num": 3,
+    "addr": "N01L04M003",
+    "zone": 16,
+    "dev": "MONITOR",
+    "graph_node": "L1:stair"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "M",
+    "num": 4,
+    "addr": "N01L04M004",
+    "zone": 16,
+    "dev": "VALVE-TAMPER",
+    "graph_node": "L1:stair"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "M",
+    "num": 5,
+    "addr": "N01L04M005",
+    "zone": 16,
+    "dev": "RELAY",
+    "graph_node": "L1:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "M",
+    "num": 6,
+    "addr": "N01L04M006",
+    "zone": 17,
+    "dev": "RELAY",
+    "graph_node": "L1:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "M",
+    "num": 1,
+    "addr": "N01L03M001",
+    "zone": 11,
+    "dev": "MONITOR",
+    "graph_node": "L1:A_dining"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "M",
+    "num": 7,
+    "addr": "N01L04M007",
+    "zone": 17,
+    "dev": "RELAY",
+    "graph_node": "L1:B_dining"
+  },
+  {
+    "node": 1,
+    "loop": 3,
+    "kind": "M",
+    "num": 2,
+    "addr": "N01L03M002",
+    "zone": 11,
+    "dev": "MONITOR",
+    "graph_node": "L1:C_dining"
+  },
+  {
+    "node": 1,
+    "loop": 4,
+    "kind": "M",
+    "num": 8,
+    "addr": "N01L04M008",
+    "zone": 17,
+    "dev": "RELAY",
+    "graph_node": "L1:D_dining"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 1,
+    "addr": "N01L05D001",
+    "zone": 21,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:A_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 2,
+    "addr": "N01L05D002",
+    "zone": 21,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:A_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 3,
+    "addr": "N01L05D003",
+    "zone": 21,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:A_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 4,
+    "addr": "N01L05D004",
+    "zone": 21,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:A_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 5,
+    "addr": "N01L05D005",
+    "zone": 21,
+    "dev": "HEAT",
+    "graph_node": "L2:A_utility"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 6,
+    "addr": "N01L05D006",
+    "zone": 22,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:A_dining"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 7,
+    "addr": "N01L05D007",
+    "zone": 22,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:A_dining"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 8,
+    "addr": "N01L05D008",
+    "zone": 22,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:A_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 9,
+    "addr": "N01L05D009",
+    "zone": 22,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:A_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 10,
+    "addr": "N01L05D010",
+    "zone": 22,
+    "dev": "HEAT",
+    "graph_node": "L2:A_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 11,
+    "addr": "N01L05D011",
+    "zone": 23,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:A_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 12,
+    "addr": "N01L05D012",
+    "zone": 23,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:A_formal"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 13,
+    "addr": "N01L05D013",
+    "zone": 23,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:A_formal"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 1,
+    "addr": "N01L06D001",
+    "zone": 26,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:B_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 2,
+    "addr": "N01L06D002",
+    "zone": 26,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:B_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 3,
+    "addr": "N01L06D003",
+    "zone": 26,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:B_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 4,
+    "addr": "N01L06D004",
+    "zone": 26,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:B_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 5,
+    "addr": "N01L06D005",
+    "zone": 26,
+    "dev": "HEAT",
+    "graph_node": "L2:B_utility"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 6,
+    "addr": "N01L06D006",
+    "zone": 27,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:B_dining"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 7,
+    "addr": "N01L06D007",
+    "zone": 27,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:B_dining"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 8,
+    "addr": "N01L06D008",
+    "zone": 27,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:B_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 9,
+    "addr": "N01L06D009",
+    "zone": 27,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:B_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 10,
+    "addr": "N01L06D010",
+    "zone": 27,
+    "dev": "HEAT",
+    "graph_node": "L2:B_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 11,
+    "addr": "N01L06D011",
+    "zone": 28,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:B_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 12,
+    "addr": "N01L06D012",
+    "zone": 28,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:B_formal"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 13,
+    "addr": "N01L06D013",
+    "zone": 28,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:B_formal"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 14,
+    "addr": "N01L05D014",
+    "zone": 23,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:C_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 15,
+    "addr": "N01L05D015",
+    "zone": 23,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:C_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 14,
+    "addr": "N01L06D014",
+    "zone": 28,
+    "dev": "HEAT",
+    "graph_node": "L2:C_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 15,
+    "addr": "N01L06D015",
+    "zone": 28,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:C_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 16,
+    "addr": "N01L05D016",
+    "zone": 24,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:C_formal"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 17,
+    "addr": "N01L05D017",
+    "zone": 24,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:C_formal"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 18,
+    "addr": "N01L05D018",
+    "zone": 24,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:C_dining"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 19,
+    "addr": "N01L05D019",
+    "zone": 24,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:C_dining"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 16,
+    "addr": "N01L06D016",
+    "zone": 29,
+    "dev": "HEAT",
+    "graph_node": "L2:C_utility"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 20,
+    "addr": "N01L05D020",
+    "zone": 24,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:C_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 21,
+    "addr": "N01L05D021",
+    "zone": 25,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:C_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 22,
+    "addr": "N01L05D022",
+    "zone": 25,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:C_bed4"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 23,
+    "addr": "N01L05D023",
+    "zone": 25,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:C_bed4"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 17,
+    "addr": "N01L06D017",
+    "zone": 29,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:C_bed5"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 18,
+    "addr": "N01L06D018",
+    "zone": 29,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:C_bed5"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 19,
+    "addr": "N01L06D019",
+    "zone": 29,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:C_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 20,
+    "addr": "N01L06D020",
+    "zone": 29,
+    "dev": "MULTI-CO",
+    "graph_node": "L2:C_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 21,
+    "addr": "N01L06D021",
+    "zone": 30,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 22,
+    "addr": "N01L06D022",
+    "zone": 30,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 23,
+    "addr": "N01L06D023",
+    "zone": 30,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:stair"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 24,
+    "addr": "N01L06D024",
+    "zone": 30,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:stair"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 24,
+    "addr": "N01L05D024",
+    "zone": 25,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:liftA"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "D",
+    "num": 25,
+    "addr": "N01L05D025",
+    "zone": 25,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:liftB"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "D",
+    "num": 25,
+    "addr": "N01L06D025",
+    "zone": 30,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 9,
+    "kind": "D",
+    "num": 7,
+    "addr": "N01L09D007",
+    "zone": 42,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L2:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "M",
+    "num": 1,
+    "addr": "N01L06M001",
+    "zone": 26,
+    "dev": "PULL-STATION",
+    "graph_node": "L2:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "M",
+    "num": 2,
+    "addr": "N01L06M002",
+    "zone": 26,
+    "dev": "PULL-STATION",
+    "graph_node": "L2:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "M",
+    "num": 3,
+    "addr": "N01L06M003",
+    "zone": 26,
+    "dev": "MONITOR",
+    "graph_node": "L2:stair"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "M",
+    "num": 4,
+    "addr": "N01L06M004",
+    "zone": 26,
+    "dev": "VALVE-TAMPER",
+    "graph_node": "L2:stair"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "M",
+    "num": 5,
+    "addr": "N01L06M005",
+    "zone": 26,
+    "dev": "RELAY",
+    "graph_node": "L2:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "M",
+    "num": 6,
+    "addr": "N01L06M006",
+    "zone": 27,
+    "dev": "RELAY",
+    "graph_node": "L2:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 5,
+    "kind": "M",
+    "num": 1,
+    "addr": "N01L05M001",
+    "zone": 21,
+    "dev": "MONITOR",
+    "graph_node": "L2:A_dining"
+  },
+  {
+    "node": 1,
+    "loop": 6,
+    "kind": "M",
+    "num": 7,
+    "addr": "N01L06M007",
+    "zone": 27,
+    "dev": "MONITOR",
+    "graph_node": "L2:B_dining"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 1,
+    "addr": "N01L07D001",
+    "zone": 31,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:A_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 2,
+    "addr": "N01L07D002",
+    "zone": 31,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:A_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 3,
+    "addr": "N01L07D003",
+    "zone": 31,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:A_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 4,
+    "addr": "N01L07D004",
+    "zone": 31,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:A_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 5,
+    "addr": "N01L07D005",
+    "zone": 31,
+    "dev": "HEAT",
+    "graph_node": "L3:A_utility"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 6,
+    "addr": "N01L07D006",
+    "zone": 32,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:A_dining"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 7,
+    "addr": "N01L07D007",
+    "zone": 32,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:A_dining"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 8,
+    "addr": "N01L07D008",
+    "zone": 32,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:A_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 9,
+    "addr": "N01L07D009",
+    "zone": 32,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:A_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 10,
+    "addr": "N01L07D010",
+    "zone": 32,
+    "dev": "HEAT",
+    "graph_node": "L3:A_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 11,
+    "addr": "N01L07D011",
+    "zone": 33,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:A_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 12,
+    "addr": "N01L07D012",
+    "zone": 33,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:A_formal"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 13,
+    "addr": "N01L07D013",
+    "zone": 33,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:A_formal"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 1,
+    "addr": "N01L08D001",
+    "zone": 36,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:B_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 2,
+    "addr": "N01L08D002",
+    "zone": 36,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:B_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 3,
+    "addr": "N01L08D003",
+    "zone": 36,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:B_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 4,
+    "addr": "N01L08D004",
+    "zone": 36,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:B_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 5,
+    "addr": "N01L08D005",
+    "zone": 36,
+    "dev": "HEAT",
+    "graph_node": "L3:B_utility"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 6,
+    "addr": "N01L08D006",
+    "zone": 37,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:B_dining"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 7,
+    "addr": "N01L08D007",
+    "zone": 37,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:B_dining"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 8,
+    "addr": "N01L08D008",
+    "zone": 37,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:B_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 9,
+    "addr": "N01L08D009",
+    "zone": 37,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:B_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 10,
+    "addr": "N01L08D010",
+    "zone": 37,
+    "dev": "HEAT",
+    "graph_node": "L3:B_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 11,
+    "addr": "N01L08D011",
+    "zone": 38,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:B_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 12,
+    "addr": "N01L08D012",
+    "zone": 38,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:B_formal"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 13,
+    "addr": "N01L08D013",
+    "zone": 38,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:B_formal"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 14,
+    "addr": "N01L07D014",
+    "zone": 33,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:C_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 15,
+    "addr": "N01L07D015",
+    "zone": 33,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:C_bed3"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 14,
+    "addr": "N01L08D014",
+    "zone": 38,
+    "dev": "HEAT",
+    "graph_node": "L3:C_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 15,
+    "addr": "N01L08D015",
+    "zone": 38,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:C_kitchen"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 16,
+    "addr": "N01L07D016",
+    "zone": 34,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:C_formal"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 17,
+    "addr": "N01L07D017",
+    "zone": 34,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:C_formal"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 18,
+    "addr": "N01L07D018",
+    "zone": 34,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:C_dining"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 19,
+    "addr": "N01L07D019",
+    "zone": 34,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:C_dining"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 16,
+    "addr": "N01L08D016",
+    "zone": 39,
+    "dev": "HEAT",
+    "graph_node": "L3:C_utility"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 20,
+    "addr": "N01L07D020",
+    "zone": 34,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:C_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 21,
+    "addr": "N01L07D021",
+    "zone": 35,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:C_bed1"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 22,
+    "addr": "N01L07D022",
+    "zone": 35,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:C_bed4"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 23,
+    "addr": "N01L07D023",
+    "zone": 35,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:C_bed4"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 17,
+    "addr": "N01L08D017",
+    "zone": 39,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:C_bed5"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 18,
+    "addr": "N01L08D018",
+    "zone": 39,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:C_bed5"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 19,
+    "addr": "N01L08D019",
+    "zone": 39,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:C_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 20,
+    "addr": "N01L08D020",
+    "zone": 39,
+    "dev": "MULTI-CO",
+    "graph_node": "L3:C_bed2"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 21,
+    "addr": "N01L08D021",
+    "zone": 40,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 22,
+    "addr": "N01L08D022",
+    "zone": 40,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 23,
+    "addr": "N01L08D023",
+    "zone": 40,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:stair"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 24,
+    "addr": "N01L08D024",
+    "zone": 40,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:stair"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 24,
+    "addr": "N01L07D024",
+    "zone": 35,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:liftA"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "D",
+    "num": 25,
+    "addr": "N01L07D025",
+    "zone": 35,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:liftB"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "D",
+    "num": 25,
+    "addr": "N01L08D025",
+    "zone": 40,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 9,
+    "kind": "D",
+    "num": 8,
+    "addr": "N01L09D008",
+    "zone": 42,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L3:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "M",
+    "num": 1,
+    "addr": "N01L08M001",
+    "zone": 36,
+    "dev": "PULL-STATION",
+    "graph_node": "L3:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "M",
+    "num": 2,
+    "addr": "N01L08M002",
+    "zone": 36,
+    "dev": "PULL-STATION",
+    "graph_node": "L3:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "M",
+    "num": 3,
+    "addr": "N01L08M003",
+    "zone": 36,
+    "dev": "MONITOR",
+    "graph_node": "L3:stair"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "M",
+    "num": 4,
+    "addr": "N01L08M004",
+    "zone": 36,
+    "dev": "VALVE-TAMPER",
+    "graph_node": "L3:stair"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "M",
+    "num": 5,
+    "addr": "N01L08M005",
+    "zone": 36,
+    "dev": "RELAY",
+    "graph_node": "L3:lobby1"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "M",
+    "num": 6,
+    "addr": "N01L08M006",
+    "zone": 37,
+    "dev": "RELAY",
+    "graph_node": "L3:lobby2"
+  },
+  {
+    "node": 1,
+    "loop": 7,
+    "kind": "M",
+    "num": 1,
+    "addr": "N01L07M001",
+    "zone": 31,
+    "dev": "MONITOR",
+    "graph_node": "L3:A_dining"
+  },
+  {
+    "node": 1,
+    "loop": 8,
+    "kind": "M",
+    "num": 7,
+    "addr": "N01L08M007",
+    "zone": 37,
+    "dev": "MONITOR",
+    "graph_node": "L3:B_dining"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 1,
+    "addr": "N02L01D001",
+    "zone": 1,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:A_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 2,
+    "addr": "N02L01D002",
+    "zone": 1,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:A_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 3,
+    "addr": "N02L01D003",
+    "zone": 1,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:A_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 4,
+    "addr": "N02L01D004",
+    "zone": 1,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:A_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 5,
+    "addr": "N02L01D005",
+    "zone": 1,
+    "dev": "HEAT",
+    "graph_node": "L4:A_utility"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 6,
+    "addr": "N02L01D006",
+    "zone": 2,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:A_dining"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 7,
+    "addr": "N02L01D007",
+    "zone": 2,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:A_dining"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 8,
+    "addr": "N02L01D008",
+    "zone": 2,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:A_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 9,
+    "addr": "N02L01D009",
+    "zone": 2,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:A_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 10,
+    "addr": "N02L01D010",
+    "zone": 2,
+    "dev": "HEAT",
+    "graph_node": "L4:A_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 11,
+    "addr": "N02L01D011",
+    "zone": 3,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:A_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 12,
+    "addr": "N02L01D012",
+    "zone": 3,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:A_formal"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 13,
+    "addr": "N02L01D013",
+    "zone": 3,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:A_formal"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 1,
+    "addr": "N02L02D001",
+    "zone": 6,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:B_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 2,
+    "addr": "N02L02D002",
+    "zone": 6,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:B_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 3,
+    "addr": "N02L02D003",
+    "zone": 6,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:B_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 4,
+    "addr": "N02L02D004",
+    "zone": 6,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:B_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 5,
+    "addr": "N02L02D005",
+    "zone": 6,
+    "dev": "HEAT",
+    "graph_node": "L4:B_utility"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 6,
+    "addr": "N02L02D006",
+    "zone": 7,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:B_dining"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 7,
+    "addr": "N02L02D007",
+    "zone": 7,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:B_dining"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 8,
+    "addr": "N02L02D008",
+    "zone": 7,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:B_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 9,
+    "addr": "N02L02D009",
+    "zone": 7,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:B_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 10,
+    "addr": "N02L02D010",
+    "zone": 7,
+    "dev": "HEAT",
+    "graph_node": "L4:B_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 11,
+    "addr": "N02L02D011",
+    "zone": 8,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:B_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 12,
+    "addr": "N02L02D012",
+    "zone": 8,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:B_formal"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 13,
+    "addr": "N02L02D013",
+    "zone": 8,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:B_formal"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 14,
+    "addr": "N02L01D014",
+    "zone": 3,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:C_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 15,
+    "addr": "N02L01D015",
+    "zone": 3,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:C_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 14,
+    "addr": "N02L02D014",
+    "zone": 8,
+    "dev": "HEAT",
+    "graph_node": "L4:C_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 15,
+    "addr": "N02L02D015",
+    "zone": 8,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:C_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 16,
+    "addr": "N02L01D016",
+    "zone": 4,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:C_formal"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 17,
+    "addr": "N02L01D017",
+    "zone": 4,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:C_formal"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 18,
+    "addr": "N02L01D018",
+    "zone": 4,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:C_dining"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 19,
+    "addr": "N02L01D019",
+    "zone": 4,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:C_dining"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 16,
+    "addr": "N02L02D016",
+    "zone": 9,
+    "dev": "HEAT",
+    "graph_node": "L4:C_utility"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 20,
+    "addr": "N02L01D020",
+    "zone": 4,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:C_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 21,
+    "addr": "N02L01D021",
+    "zone": 5,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:C_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 22,
+    "addr": "N02L01D022",
+    "zone": 5,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:C_bed4"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 23,
+    "addr": "N02L01D023",
+    "zone": 5,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:C_bed4"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 17,
+    "addr": "N02L02D017",
+    "zone": 9,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:C_bed5"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 18,
+    "addr": "N02L02D018",
+    "zone": 9,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:C_bed5"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 19,
+    "addr": "N02L02D019",
+    "zone": 9,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:C_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 20,
+    "addr": "N02L02D020",
+    "zone": 9,
+    "dev": "MULTI-CO",
+    "graph_node": "L4:C_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 21,
+    "addr": "N02L02D021",
+    "zone": 10,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 22,
+    "addr": "N02L02D022",
+    "zone": 10,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 23,
+    "addr": "N02L02D023",
+    "zone": 10,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:stair"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 24,
+    "addr": "N02L02D024",
+    "zone": 10,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:stair"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 24,
+    "addr": "N02L01D024",
+    "zone": 5,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:liftA"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "D",
+    "num": 25,
+    "addr": "N02L01D025",
+    "zone": 5,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:liftB"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "D",
+    "num": 25,
+    "addr": "N02L02D025",
+    "zone": 10,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 9,
+    "kind": "D",
+    "num": 1,
+    "addr": "N02L09D001",
+    "zone": 41,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L4:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "M",
+    "num": 1,
+    "addr": "N02L02M001",
+    "zone": 6,
+    "dev": "PULL-STATION",
+    "graph_node": "L4:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "M",
+    "num": 2,
+    "addr": "N02L02M002",
+    "zone": 6,
+    "dev": "PULL-STATION",
+    "graph_node": "L4:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "M",
+    "num": 3,
+    "addr": "N02L02M003",
+    "zone": 6,
+    "dev": "MONITOR",
+    "graph_node": "L4:stair"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "M",
+    "num": 4,
+    "addr": "N02L02M004",
+    "zone": 6,
+    "dev": "VALVE-TAMPER",
+    "graph_node": "L4:stair"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "M",
+    "num": 5,
+    "addr": "N02L02M005",
+    "zone": 6,
+    "dev": "RELAY",
+    "graph_node": "L4:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "M",
+    "num": 6,
+    "addr": "N02L02M006",
+    "zone": 7,
+    "dev": "RELAY",
+    "graph_node": "L4:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 1,
+    "kind": "M",
+    "num": 1,
+    "addr": "N02L01M001",
+    "zone": 1,
+    "dev": "MONITOR",
+    "graph_node": "L4:A_dining"
+  },
+  {
+    "node": 2,
+    "loop": 2,
+    "kind": "M",
+    "num": 7,
+    "addr": "N02L02M007",
+    "zone": 7,
+    "dev": "MONITOR",
+    "graph_node": "L4:B_dining"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 1,
+    "addr": "N02L03D001",
+    "zone": 11,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:A_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 2,
+    "addr": "N02L03D002",
+    "zone": 11,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:A_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 3,
+    "addr": "N02L03D003",
+    "zone": 11,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:A_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 4,
+    "addr": "N02L03D004",
+    "zone": 11,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:A_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 5,
+    "addr": "N02L03D005",
+    "zone": 11,
+    "dev": "HEAT",
+    "graph_node": "L5:A_utility"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 6,
+    "addr": "N02L03D006",
+    "zone": 12,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:A_dining"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 7,
+    "addr": "N02L03D007",
+    "zone": 12,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:A_dining"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 8,
+    "addr": "N02L03D008",
+    "zone": 12,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:A_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 9,
+    "addr": "N02L03D009",
+    "zone": 12,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:A_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 10,
+    "addr": "N02L03D010",
+    "zone": 12,
+    "dev": "HEAT",
+    "graph_node": "L5:A_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 11,
+    "addr": "N02L03D011",
+    "zone": 13,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:A_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 12,
+    "addr": "N02L03D012",
+    "zone": 13,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:A_formal"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 13,
+    "addr": "N02L03D013",
+    "zone": 13,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:A_formal"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 1,
+    "addr": "N02L04D001",
+    "zone": 16,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:B_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 2,
+    "addr": "N02L04D002",
+    "zone": 16,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:B_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 3,
+    "addr": "N02L04D003",
+    "zone": 16,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:B_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 4,
+    "addr": "N02L04D004",
+    "zone": 16,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:B_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 5,
+    "addr": "N02L04D005",
+    "zone": 16,
+    "dev": "HEAT",
+    "graph_node": "L5:B_utility"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 6,
+    "addr": "N02L04D006",
+    "zone": 17,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:B_dining"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 7,
+    "addr": "N02L04D007",
+    "zone": 17,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:B_dining"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 8,
+    "addr": "N02L04D008",
+    "zone": 17,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:B_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 9,
+    "addr": "N02L04D009",
+    "zone": 17,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:B_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 10,
+    "addr": "N02L04D010",
+    "zone": 17,
+    "dev": "HEAT",
+    "graph_node": "L5:B_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 11,
+    "addr": "N02L04D011",
+    "zone": 18,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:B_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 12,
+    "addr": "N02L04D012",
+    "zone": 18,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:B_formal"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 13,
+    "addr": "N02L04D013",
+    "zone": 18,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:B_formal"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 14,
+    "addr": "N02L03D014",
+    "zone": 13,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:C_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 15,
+    "addr": "N02L03D015",
+    "zone": 13,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:C_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 14,
+    "addr": "N02L04D014",
+    "zone": 18,
+    "dev": "HEAT",
+    "graph_node": "L5:C_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 15,
+    "addr": "N02L04D015",
+    "zone": 18,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:C_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 16,
+    "addr": "N02L03D016",
+    "zone": 14,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:C_formal"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 17,
+    "addr": "N02L03D017",
+    "zone": 14,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:C_formal"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 18,
+    "addr": "N02L03D018",
+    "zone": 14,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:C_dining"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 19,
+    "addr": "N02L03D019",
+    "zone": 14,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:C_dining"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 16,
+    "addr": "N02L04D016",
+    "zone": 19,
+    "dev": "HEAT",
+    "graph_node": "L5:C_utility"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 20,
+    "addr": "N02L03D020",
+    "zone": 14,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:C_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 21,
+    "addr": "N02L03D021",
+    "zone": 15,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:C_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 22,
+    "addr": "N02L03D022",
+    "zone": 15,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:C_bed4"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 23,
+    "addr": "N02L03D023",
+    "zone": 15,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:C_bed4"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 17,
+    "addr": "N02L04D017",
+    "zone": 19,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:C_bed5"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 18,
+    "addr": "N02L04D018",
+    "zone": 19,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:C_bed5"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 19,
+    "addr": "N02L04D019",
+    "zone": 19,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:C_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 20,
+    "addr": "N02L04D020",
+    "zone": 19,
+    "dev": "MULTI-CO",
+    "graph_node": "L5:C_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 21,
+    "addr": "N02L04D021",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 22,
+    "addr": "N02L04D022",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 23,
+    "addr": "N02L04D023",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:stair"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 24,
+    "addr": "N02L04D024",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:stair"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 24,
+    "addr": "N02L03D024",
+    "zone": 15,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:liftA"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "D",
+    "num": 25,
+    "addr": "N02L03D025",
+    "zone": 15,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:liftB"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "D",
+    "num": 25,
+    "addr": "N02L04D025",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 9,
+    "kind": "D",
+    "num": 2,
+    "addr": "N02L09D002",
+    "zone": 41,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L5:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "M",
+    "num": 1,
+    "addr": "N02L04M001",
+    "zone": 16,
+    "dev": "PULL-STATION",
+    "graph_node": "L5:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "M",
+    "num": 2,
+    "addr": "N02L04M002",
+    "zone": 16,
+    "dev": "PULL-STATION",
+    "graph_node": "L5:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "M",
+    "num": 3,
+    "addr": "N02L04M003",
+    "zone": 16,
+    "dev": "MONITOR",
+    "graph_node": "L5:stair"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "M",
+    "num": 4,
+    "addr": "N02L04M004",
+    "zone": 16,
+    "dev": "VALVE-TAMPER",
+    "graph_node": "L5:stair"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "M",
+    "num": 5,
+    "addr": "N02L04M005",
+    "zone": 16,
+    "dev": "RELAY",
+    "graph_node": "L5:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "M",
+    "num": 6,
+    "addr": "N02L04M006",
+    "zone": 17,
+    "dev": "RELAY",
+    "graph_node": "L5:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 3,
+    "kind": "M",
+    "num": 1,
+    "addr": "N02L03M001",
+    "zone": 11,
+    "dev": "MONITOR",
+    "graph_node": "L5:A_dining"
+  },
+  {
+    "node": 2,
+    "loop": 4,
+    "kind": "M",
+    "num": 7,
+    "addr": "N02L04M007",
+    "zone": 17,
+    "dev": "MONITOR",
+    "graph_node": "L5:B_dining"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 1,
+    "addr": "N02L05D001",
+    "zone": 21,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:A_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 2,
+    "addr": "N02L05D002",
+    "zone": 21,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:A_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 3,
+    "addr": "N02L05D003",
+    "zone": 21,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:A_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 4,
+    "addr": "N02L05D004",
+    "zone": 21,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:A_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 5,
+    "addr": "N02L05D005",
+    "zone": 21,
+    "dev": "HEAT",
+    "graph_node": "L6:A_utility"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 6,
+    "addr": "N02L05D006",
+    "zone": 22,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:A_dining"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 7,
+    "addr": "N02L05D007",
+    "zone": 22,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:A_dining"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 8,
+    "addr": "N02L05D008",
+    "zone": 22,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:A_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 9,
+    "addr": "N02L05D009",
+    "zone": 22,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:A_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 10,
+    "addr": "N02L05D010",
+    "zone": 22,
+    "dev": "HEAT",
+    "graph_node": "L6:A_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 11,
+    "addr": "N02L05D011",
+    "zone": 23,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:A_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 12,
+    "addr": "N02L05D012",
+    "zone": 23,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:A_formal"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 13,
+    "addr": "N02L05D013",
+    "zone": 23,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:A_formal"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 1,
+    "addr": "N02L06D001",
+    "zone": 26,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:B_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 2,
+    "addr": "N02L06D002",
+    "zone": 26,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:B_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 3,
+    "addr": "N02L06D003",
+    "zone": 26,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:B_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 4,
+    "addr": "N02L06D004",
+    "zone": 26,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:B_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 5,
+    "addr": "N02L06D005",
+    "zone": 26,
+    "dev": "HEAT",
+    "graph_node": "L6:B_utility"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 6,
+    "addr": "N02L06D006",
+    "zone": 27,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:B_dining"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 7,
+    "addr": "N02L06D007",
+    "zone": 27,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:B_dining"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 8,
+    "addr": "N02L06D008",
+    "zone": 27,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:B_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 9,
+    "addr": "N02L06D009",
+    "zone": 27,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:B_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 10,
+    "addr": "N02L06D010",
+    "zone": 27,
+    "dev": "HEAT",
+    "graph_node": "L6:B_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 11,
+    "addr": "N02L06D011",
+    "zone": 28,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:B_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 12,
+    "addr": "N02L06D012",
+    "zone": 28,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:B_formal"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 13,
+    "addr": "N02L06D013",
+    "zone": 28,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:B_formal"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 14,
+    "addr": "N02L05D014",
+    "zone": 23,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:C_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 15,
+    "addr": "N02L05D015",
+    "zone": 23,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:C_bed3"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 14,
+    "addr": "N02L06D014",
+    "zone": 28,
+    "dev": "HEAT",
+    "graph_node": "L6:C_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 15,
+    "addr": "N02L06D015",
+    "zone": 28,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:C_kitchen"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 16,
+    "addr": "N02L05D016",
+    "zone": 24,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:C_formal"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 17,
+    "addr": "N02L05D017",
+    "zone": 24,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:C_formal"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 18,
+    "addr": "N02L05D018",
+    "zone": 24,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:C_dining"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 19,
+    "addr": "N02L05D019",
+    "zone": 24,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:C_dining"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 16,
+    "addr": "N02L06D016",
+    "zone": 29,
+    "dev": "HEAT",
+    "graph_node": "L6:C_utility"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 20,
+    "addr": "N02L05D020",
+    "zone": 24,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:C_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 21,
+    "addr": "N02L05D021",
+    "zone": 25,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:C_bed1"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 22,
+    "addr": "N02L05D022",
+    "zone": 25,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:C_bed4"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 23,
+    "addr": "N02L05D023",
+    "zone": 25,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:C_bed4"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 17,
+    "addr": "N02L06D017",
+    "zone": 29,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:C_bed5"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 18,
+    "addr": "N02L06D018",
+    "zone": 29,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:C_bed5"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 19,
+    "addr": "N02L06D019",
+    "zone": 29,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:C_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 20,
+    "addr": "N02L06D020",
+    "zone": 29,
+    "dev": "MULTI-CO",
+    "graph_node": "L6:C_bed2"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 21,
+    "addr": "N02L06D021",
+    "zone": 30,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 22,
+    "addr": "N02L06D022",
+    "zone": 30,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 23,
+    "addr": "N02L06D023",
+    "zone": 30,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:stair"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 24,
+    "addr": "N02L06D024",
+    "zone": 30,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:stair"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 24,
+    "addr": "N02L05D024",
+    "zone": 25,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:liftA"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "D",
+    "num": 25,
+    "addr": "N02L05D025",
+    "zone": 25,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:liftB"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "D",
+    "num": 25,
+    "addr": "N02L06D025",
+    "zone": 30,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 9,
+    "kind": "D",
+    "num": 3,
+    "addr": "N02L09D003",
+    "zone": 41,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L6:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "M",
+    "num": 1,
+    "addr": "N02L06M001",
+    "zone": 26,
+    "dev": "PULL-STATION",
+    "graph_node": "L6:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "M",
+    "num": 2,
+    "addr": "N02L06M002",
+    "zone": 26,
+    "dev": "PULL-STATION",
+    "graph_node": "L6:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "M",
+    "num": 3,
+    "addr": "N02L06M003",
+    "zone": 26,
+    "dev": "MONITOR",
+    "graph_node": "L6:stair"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "M",
+    "num": 4,
+    "addr": "N02L06M004",
+    "zone": 26,
+    "dev": "VALVE-TAMPER",
+    "graph_node": "L6:stair"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "M",
+    "num": 5,
+    "addr": "N02L06M005",
+    "zone": 26,
+    "dev": "RELAY",
+    "graph_node": "L6:lobby1"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "M",
+    "num": 6,
+    "addr": "N02L06M006",
+    "zone": 27,
+    "dev": "RELAY",
+    "graph_node": "L6:lobby2"
+  },
+  {
+    "node": 2,
+    "loop": 5,
+    "kind": "M",
+    "num": 1,
+    "addr": "N02L05M001",
+    "zone": 21,
+    "dev": "MONITOR",
+    "graph_node": "L6:A_dining"
+  },
+  {
+    "node": 2,
+    "loop": 6,
+    "kind": "M",
+    "num": 7,
+    "addr": "N02L06M007",
+    "zone": 27,
+    "dev": "MONITOR",
+    "graph_node": "L6:B_dining"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 1,
+    "addr": "N03L01D001",
+    "zone": 1,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:A_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 2,
+    "addr": "N03L01D002",
+    "zone": 1,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:A_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 3,
+    "addr": "N03L01D003",
+    "zone": 1,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:A_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 4,
+    "addr": "N03L01D004",
+    "zone": 1,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:A_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 5,
+    "addr": "N03L01D005",
+    "zone": 1,
+    "dev": "HEAT",
+    "graph_node": "L7:A_utility"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 6,
+    "addr": "N03L01D006",
+    "zone": 2,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:A_dining"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 7,
+    "addr": "N03L01D007",
+    "zone": 2,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:A_dining"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 8,
+    "addr": "N03L01D008",
+    "zone": 2,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:A_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 9,
+    "addr": "N03L01D009",
+    "zone": 2,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:A_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 10,
+    "addr": "N03L01D010",
+    "zone": 2,
+    "dev": "HEAT",
+    "graph_node": "L7:A_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 11,
+    "addr": "N03L01D011",
+    "zone": 3,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:A_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 12,
+    "addr": "N03L01D012",
+    "zone": 3,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:A_formal"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 13,
+    "addr": "N03L01D013",
+    "zone": 3,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:A_formal"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 1,
+    "addr": "N03L02D001",
+    "zone": 6,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:B_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 2,
+    "addr": "N03L02D002",
+    "zone": 6,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:B_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 3,
+    "addr": "N03L02D003",
+    "zone": 6,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:B_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 4,
+    "addr": "N03L02D004",
+    "zone": 6,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:B_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 5,
+    "addr": "N03L02D005",
+    "zone": 6,
+    "dev": "HEAT",
+    "graph_node": "L7:B_utility"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 6,
+    "addr": "N03L02D006",
+    "zone": 7,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:B_dining"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 7,
+    "addr": "N03L02D007",
+    "zone": 7,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:B_dining"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 8,
+    "addr": "N03L02D008",
+    "zone": 7,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:B_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 9,
+    "addr": "N03L02D009",
+    "zone": 7,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:B_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 10,
+    "addr": "N03L02D010",
+    "zone": 7,
+    "dev": "HEAT",
+    "graph_node": "L7:B_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 11,
+    "addr": "N03L02D011",
+    "zone": 8,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:B_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 12,
+    "addr": "N03L02D012",
+    "zone": 8,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:B_formal"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 13,
+    "addr": "N03L02D013",
+    "zone": 8,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:B_formal"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 14,
+    "addr": "N03L01D014",
+    "zone": 3,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:C_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 15,
+    "addr": "N03L01D015",
+    "zone": 3,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:C_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 14,
+    "addr": "N03L02D014",
+    "zone": 8,
+    "dev": "HEAT",
+    "graph_node": "L7:C_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 15,
+    "addr": "N03L02D015",
+    "zone": 8,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:C_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 16,
+    "addr": "N03L01D016",
+    "zone": 4,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:C_formal"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 17,
+    "addr": "N03L01D017",
+    "zone": 4,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:C_formal"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 18,
+    "addr": "N03L01D018",
+    "zone": 4,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:C_dining"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 19,
+    "addr": "N03L01D019",
+    "zone": 4,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:C_dining"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 16,
+    "addr": "N03L02D016",
+    "zone": 9,
+    "dev": "HEAT",
+    "graph_node": "L7:C_utility"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 20,
+    "addr": "N03L01D020",
+    "zone": 4,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:C_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 21,
+    "addr": "N03L01D021",
+    "zone": 5,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:C_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 22,
+    "addr": "N03L01D022",
+    "zone": 5,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:C_bed4"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 23,
+    "addr": "N03L01D023",
+    "zone": 5,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:C_bed4"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 17,
+    "addr": "N03L02D017",
+    "zone": 9,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:C_bed5"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 18,
+    "addr": "N03L02D018",
+    "zone": 9,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:C_bed5"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 19,
+    "addr": "N03L02D019",
+    "zone": 9,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:C_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 20,
+    "addr": "N03L02D020",
+    "zone": 9,
+    "dev": "MULTI-CO",
+    "graph_node": "L7:C_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 21,
+    "addr": "N03L02D021",
+    "zone": 10,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:lobby1"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 22,
+    "addr": "N03L02D022",
+    "zone": 10,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:lobby1"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 23,
+    "addr": "N03L02D023",
+    "zone": 10,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:stair"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 24,
+    "addr": "N03L02D024",
+    "zone": 10,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:stair"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 24,
+    "addr": "N03L01D024",
+    "zone": 5,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:liftA"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "D",
+    "num": 25,
+    "addr": "N03L01D025",
+    "zone": 5,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:liftB"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "D",
+    "num": 25,
+    "addr": "N03L02D025",
+    "zone": 10,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:lobby2"
+  },
+  {
+    "node": 3,
+    "loop": 9,
+    "kind": "D",
+    "num": 1,
+    "addr": "N03L09D001",
+    "zone": 41,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L7:lobby2"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "M",
+    "num": 1,
+    "addr": "N03L02M001",
+    "zone": 6,
+    "dev": "PULL-STATION",
+    "graph_node": "L7:lobby1"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "M",
+    "num": 2,
+    "addr": "N03L02M002",
+    "zone": 6,
+    "dev": "PULL-STATION",
+    "graph_node": "L7:lobby2"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "M",
+    "num": 3,
+    "addr": "N03L02M003",
+    "zone": 6,
+    "dev": "MONITOR",
+    "graph_node": "L7:stair"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "M",
+    "num": 4,
+    "addr": "N03L02M004",
+    "zone": 6,
+    "dev": "VALVE-TAMPER",
+    "graph_node": "L7:stair"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "M",
+    "num": 5,
+    "addr": "N03L02M005",
+    "zone": 6,
+    "dev": "RELAY",
+    "graph_node": "L7:lobby1"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "M",
+    "num": 6,
+    "addr": "N03L02M006",
+    "zone": 7,
+    "dev": "RELAY",
+    "graph_node": "L7:lobby2"
+  },
+  {
+    "node": 3,
+    "loop": 1,
+    "kind": "M",
+    "num": 1,
+    "addr": "N03L01M001",
+    "zone": 1,
+    "dev": "MONITOR",
+    "graph_node": "L7:A_dining"
+  },
+  {
+    "node": 3,
+    "loop": 2,
+    "kind": "M",
+    "num": 7,
+    "addr": "N03L02M007",
+    "zone": 7,
+    "dev": "MONITOR",
+    "graph_node": "L7:B_dining"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 1,
+    "addr": "N03L03D001",
+    "zone": 11,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:A_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 2,
+    "addr": "N03L03D002",
+    "zone": 11,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:A_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 3,
+    "addr": "N03L03D003",
+    "zone": 11,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:A_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 4,
+    "addr": "N03L03D004",
+    "zone": 11,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:A_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 5,
+    "addr": "N03L03D005",
+    "zone": 11,
+    "dev": "HEAT",
+    "graph_node": "L8:A_utility"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 6,
+    "addr": "N03L03D006",
+    "zone": 12,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:A_dining"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 7,
+    "addr": "N03L03D007",
+    "zone": 12,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:A_dining"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 8,
+    "addr": "N03L03D008",
+    "zone": 12,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:A_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 9,
+    "addr": "N03L03D009",
+    "zone": 12,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:A_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 10,
+    "addr": "N03L03D010",
+    "zone": 12,
+    "dev": "HEAT",
+    "graph_node": "L8:A_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 11,
+    "addr": "N03L03D011",
+    "zone": 13,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:A_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 12,
+    "addr": "N03L03D012",
+    "zone": 13,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:A_formal"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 13,
+    "addr": "N03L03D013",
+    "zone": 13,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:A_formal"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 1,
+    "addr": "N03L04D001",
+    "zone": 16,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:B_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 2,
+    "addr": "N03L04D002",
+    "zone": 16,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:B_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 3,
+    "addr": "N03L04D003",
+    "zone": 16,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:B_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 4,
+    "addr": "N03L04D004",
+    "zone": 16,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:B_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 5,
+    "addr": "N03L04D005",
+    "zone": 16,
+    "dev": "HEAT",
+    "graph_node": "L8:B_utility"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 6,
+    "addr": "N03L04D006",
+    "zone": 17,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:B_dining"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 7,
+    "addr": "N03L04D007",
+    "zone": 17,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:B_dining"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 8,
+    "addr": "N03L04D008",
+    "zone": 17,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:B_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 9,
+    "addr": "N03L04D009",
+    "zone": 17,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:B_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 10,
+    "addr": "N03L04D010",
+    "zone": 17,
+    "dev": "HEAT",
+    "graph_node": "L8:B_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 11,
+    "addr": "N03L04D011",
+    "zone": 18,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:B_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 12,
+    "addr": "N03L04D012",
+    "zone": 18,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:B_formal"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 13,
+    "addr": "N03L04D013",
+    "zone": 18,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:B_formal"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 14,
+    "addr": "N03L03D014",
+    "zone": 13,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:C_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 15,
+    "addr": "N03L03D015",
+    "zone": 13,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:C_bed3"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 14,
+    "addr": "N03L04D014",
+    "zone": 18,
+    "dev": "HEAT",
+    "graph_node": "L8:C_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 15,
+    "addr": "N03L04D015",
+    "zone": 18,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:C_kitchen"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 16,
+    "addr": "N03L03D016",
+    "zone": 14,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:C_formal"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 17,
+    "addr": "N03L03D017",
+    "zone": 14,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:C_formal"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 18,
+    "addr": "N03L03D018",
+    "zone": 14,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:C_dining"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 19,
+    "addr": "N03L03D019",
+    "zone": 14,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:C_dining"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 16,
+    "addr": "N03L04D016",
+    "zone": 19,
+    "dev": "HEAT",
+    "graph_node": "L8:C_utility"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 20,
+    "addr": "N03L03D020",
+    "zone": 14,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:C_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 21,
+    "addr": "N03L03D021",
+    "zone": 15,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:C_bed1"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 22,
+    "addr": "N03L03D022",
+    "zone": 15,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:C_bed4"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 23,
+    "addr": "N03L03D023",
+    "zone": 15,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:C_bed4"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 17,
+    "addr": "N03L04D017",
+    "zone": 19,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:C_bed5"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 18,
+    "addr": "N03L04D018",
+    "zone": 19,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:C_bed5"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 19,
+    "addr": "N03L04D019",
+    "zone": 19,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:C_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 20,
+    "addr": "N03L04D020",
+    "zone": 19,
+    "dev": "MULTI-CO",
+    "graph_node": "L8:C_bed2"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 21,
+    "addr": "N03L04D021",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:lobby1"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 22,
+    "addr": "N03L04D022",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:lobby1"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 23,
+    "addr": "N03L04D023",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:stair"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 24,
+    "addr": "N03L04D024",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:stair"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 24,
+    "addr": "N03L03D024",
+    "zone": 15,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:liftA"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "D",
+    "num": 25,
+    "addr": "N03L03D025",
+    "zone": 15,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:liftB"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "D",
+    "num": 25,
+    "addr": "N03L04D025",
+    "zone": 20,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:lobby2"
+  },
+  {
+    "node": 3,
+    "loop": 9,
+    "kind": "D",
+    "num": 2,
+    "addr": "N03L09D002",
+    "zone": 41,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L8:lobby2"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "M",
+    "num": 1,
+    "addr": "N03L04M001",
+    "zone": 16,
+    "dev": "PULL-STATION",
+    "graph_node": "L8:lobby1"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "M",
+    "num": 2,
+    "addr": "N03L04M002",
+    "zone": 16,
+    "dev": "PULL-STATION",
+    "graph_node": "L8:lobby2"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "M",
+    "num": 3,
+    "addr": "N03L04M003",
+    "zone": 16,
+    "dev": "MONITOR",
+    "graph_node": "L8:stair"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "M",
+    "num": 4,
+    "addr": "N03L04M004",
+    "zone": 16,
+    "dev": "VALVE-TAMPER",
+    "graph_node": "L8:stair"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "M",
+    "num": 5,
+    "addr": "N03L04M005",
+    "zone": 16,
+    "dev": "RELAY",
+    "graph_node": "L8:lobby1"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "M",
+    "num": 6,
+    "addr": "N03L04M006",
+    "zone": 17,
+    "dev": "RELAY",
+    "graph_node": "L8:lobby2"
+  },
+  {
+    "node": 3,
+    "loop": 3,
+    "kind": "M",
+    "num": 1,
+    "addr": "N03L03M001",
+    "zone": 11,
+    "dev": "MONITOR",
+    "graph_node": "L8:A_dining"
+  },
+  {
+    "node": 3,
+    "loop": 4,
+    "kind": "M",
+    "num": 7,
+    "addr": "N03L04M007",
+    "zone": 17,
+    "dev": "MONITOR",
+    "graph_node": "L8:B_dining"
+  },
+  {
+    "node": 3,
+    "loop": 6,
+    "kind": "D",
+    "num": 1,
+    "addr": "N03L06D001",
+    "zone": 26,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L9:comm"
+  },
+  {
+    "node": 3,
+    "loop": 6,
+    "kind": "D",
+    "num": 2,
+    "addr": "N03L06D002",
+    "zone": 26,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L9:comm"
+  },
+  {
+    "node": 3,
+    "loop": 6,
+    "kind": "D",
+    "num": 3,
+    "addr": "N03L06D003",
+    "zone": 26,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L9:comm"
+  },
+  {
+    "node": 3,
+    "loop": 6,
+    "kind": "D",
+    "num": 4,
+    "addr": "N03L06D004",
+    "zone": 26,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L9:comm"
+  },
+  {
+    "node": 3,
+    "loop": 6,
+    "kind": "D",
+    "num": 5,
+    "addr": "N03L06D005",
+    "zone": 26,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L9:stair"
+  },
+  {
+    "node": 3,
+    "loop": 5,
+    "kind": "D",
+    "num": 1,
+    "addr": "N03L05D001",
+    "zone": 21,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L9:liftA"
+  },
+  {
+    "node": 3,
+    "loop": 5,
+    "kind": "D",
+    "num": 2,
+    "addr": "N03L05D002",
+    "zone": 21,
+    "dev": "SMOKE-PHOTO",
+    "graph_node": "L9:liftB"
+  },
+  {
+    "node": 3,
+    "loop": 6,
+    "kind": "D",
+    "num": 6,
+    "addr": "N03L06D006",
+    "zone": 27,
+    "dev": "HEAT",
+    "graph_node": "L9:mach"
+  },
+  {
+    "node": 3,
+    "loop": 6,
+    "kind": "M",
+    "num": 1,
+    "addr": "N03L06M001",
+    "zone": 26,
+    "dev": "PULL-STATION",
+    "graph_node": "L9:stair"
+  },
+  {
+    "node": 3,
+    "loop": 6,
+    "kind": "M",
+    "num": 2,
+    "addr": "N03L06M002",
+    "zone": 26,
+    "dev": "VALVE-TAMPER",
+    "graph_node": "L9:stair"
+  },
+  {
+    "node": 3,
+    "loop": 6,
+    "kind": "M",
+    "num": 3,
+    "addr": "N03L06M003",
+    "zone": 26,
+    "dev": "MONITOR",
+    "graph_node": "L9:stair"
+  },
+  {
+    "node": 3,
+    "loop": 6,
+    "kind": "M",
+    "num": 4,
+    "addr": "N03L06M004",
+    "zone": 26,
+    "dev": "RELAY",
+    "graph_node": "L9:stair"
+  }
+]
