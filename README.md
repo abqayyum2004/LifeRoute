@@ -10,6 +10,12 @@ LifeRoute turns fire-panel alarms into live directions for the people inside a b
 
 It is a prototype for a modelled apartment building (Aurelia Residency, 25 flats), running on a simulated panel protocol. **It is not a certified life-safety system.**
 
+## Hardware
+
+<img src="docs/OLED%20screen.jpeg" alt="ESP32 gateway OLED showing alarm counts and a detector being watched" width="360">
+
+The gateway's OLED during a test with simulated panel data. It shows the alarm count, the panel poll status and a detector reading being checked. Here the server link is running over USB serial.
+
 ## For residents
 
 - **Access in an emergency:** while a fire alarm is active, a flat number is enough and no password is asked. At other times a registered flat and password are required.
